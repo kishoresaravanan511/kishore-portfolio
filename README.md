@@ -13,8 +13,8 @@ A single-page portfolio site: plain HTML, CSS, and JavaScript. No build step, no
 
 ## Current version
 - **Theme**: soft charcoal and white, with pale yellow bubbles that collide and throw sparks. A "Light" / "Dark" button in the top bar switches themes and remembers the choice.
-- **Content**: matches the latest resume, including the GasGuard project, 260+ LeetCode problems, two hackathons, and updated skills.
-- **Credentials**: resume plus three certificates (AI Automation with Claude, AI Fluency, Java Basic). The Coursera one has a Verify link.
+- **Content**: matches the latest resume, including A.K.TEX, BeakAI, and GasGuard, 290+ LeetCode problems, two hackathons, and updated skills.
+- **Credentials**: resume plus certificates (AI Automation with Claude, AI Fluency, SQL Basic, Java Basic). Coursera and HackerRank entries have Verify links.
 
 ## Updating the resume or a certificate later
 Replace the PDF in `assets/` (keep the same file name), then `git add -A`, `git commit`, `git push`. Vercel redeploys automatically.

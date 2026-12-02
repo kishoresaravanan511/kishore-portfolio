@@ -342,6 +342,7 @@ a{ color: inherit; text-decoration: none; }
 }
 .state-title{ font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 0 0 14px; }
 .state-flow{ display:flex; align-items:center; gap: 8px; flex-wrap: wrap; }
+.file-states{ margin-top: 14px; }
 .state{
   font-family: var(--mono); font-size: 13px; font-weight: 600;
   padding: 8px 14px; border-radius: 6px; border: 1px solid var(--border);

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kishore Saravanan — Aspiring Java Backend Developer</title>
-<meta name="description" content="Portfolio of Kishore Saravanan, a Computer Science student building toward a career as a Java backend developer. Projects, skills, certificates and resume.">
+<title>Kishore Saravanan — Aspiring Java Full Stack Developer</title>
+<meta name="description" content="Portfolio of Kishore Saravanan, a Computer Science student building toward a career as a Java full stack developer. Projects, skills, certificates and resume.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script>
   // Apply the saved theme before first paint so the page doesn't flash.
@@ -60,18 +60,18 @@
   <!-- HERO -->
   <section id="home" class="hero">
     <div class="wrap hero-grid">
-      <div class="code-window" role="img" aria-label="Java class definition describing Kishore Saravanan as an aspiring backend developer">
+      <div class="code-window" role="img" aria-label="Java class definition describing Kishore Saravanan as an aspiring full stack developer">
         <div class="code-window-bar">
           <span class="dot dot-red"></span><span class="dot dot-amber"></span><span class="dot dot-green"></span>
           <span class="code-window-title">KishoreSaravanan.java</span>
         </div>
         <pre class="code-body"><code id="typedCode" aria-hidden="true"></code><span class="caret" id="caret">&nbsp;</span></pre>
-        <noscript><pre class="code-body-static">public class KishoreSaravanan implements BackendDeveloper {
-    private String role   = "Aspiring Java Backend Developer";
+        <noscript><pre class="code-body-static">public class KishoreSaravanan implements FullStackDeveloper {
+    private String role   = "Aspiring Java Full Stack Developer";
     private String base   = "Coimbatore, Tamil Nadu";
     private double cgpa   = 8.1;
-    private String[] core = {"Java", "OOP", "Java 8+", "DBMS","Multithreading"};
-    private String[] learning = {"Spring","Spring Boot","Spring MVC","SOAP", "REST APIs","JPA", "Hibernate","Maven"};
+    private String[] core = {"Java", "Spring Boot", "REST APIs", "PostgreSQL"};
+    private String[] apps  = {"Flutter", "Kotlin", "Firebase", "React.js"};
 
     public static void main(String[] args) {
         System.out.println("Building real things, one class at a time.");
@@ -82,15 +82,15 @@
       <div class="hero-copy">
         <p class="eyebrow">// entry point</p>
         <h1>Kishore Saravanan</h1>
-        <p class="hero-role">Aspiring Java Fullstack Developer</p>
-        <p class="hero-desc">Computer Science student in Coimbatore, learning to build FullStack scalable applications the way I learn everything else: by writing the code, breaking it, and reading the stack trace until it makes sense.</p>
+        <p class="hero-role">Aspiring Java Full Stack Developer</p>
+        <p class="hero-desc">Computer Science student in Coimbatore, building full stack apps from GST billing and placement prep to a simulated gas-leak monitor. I learn by writing the code, breaking it, and reading the stack trace until it makes sense.</p>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">View projects</a>
           <a href="assets/Kishore_Saravanan_updated_resume_linked.pdf" class="btn btn-ghost" download>Download resume</a>
         </div>
         <div class="status-line">
           <span class="status-dot"></span>
-          <span><span class="mono-accent">status:</span> open to entry-level Software Engineer,FullStack Developer roles</span>
+          <span><span class="mono-accent">status:</span> open to entry-level Software Engineer roles</span>
         </div>
       </div>
     </div>
@@ -100,12 +100,12 @@
   <section id="about" class="section">
     <div class="wrap">
       <p class="eyebrow">~/about</p>
-      <h2 class="section-title">Why backend</h2>
+      <h2 class="section-title">What I build</h2>
       <div class="about-grid">
         <p class="about-text">
-          I started with console programs in Java, a student record system and an inventory tracker for a jewellery shop, small worlds where every rule had to be written out by hand. That pulled me toward the part of an application nobody sees, where object-oriented design, clean data handling and exception handling decide whether the whole thing holds up.
+          I want software that holds up when the data, the network, or the user does something unexpected. That shows up in A.K.TEX, a Flutter billing app for hosiery manufacturers in Tirupur: it raises GST invoices, shares A4 PDFs, and keeps an offline cache so bills still go out when the connection drops. BeakAI is the placement-prep app I built next, with task scheduling, DSA and system design practice, and a Gemini chatbot that pairs with a daily interview alarm.
           <br><br>
-          My latest project, GasGuard, takes that further: a simulated IoT gas leakage monitor with a real-time dashboard, built around one rule, that a sudden spike must always raise a Warning before it becomes a Risk. I'm now deepening the foundation with Spring Boot, REST APIs and Hibernate, alongside DBMS and computer networks coursework, 260+ LeetCode problems, and two 24-hour hackathons.
+          GasGuard came from reading about a Bengaluru gas-leak tragedy where nothing warned people early enough. It is a simulated IoT monitor with Safe, Warning, and Risk states, and one rule: a sudden spike always raises a Warning before it becomes a Risk. I'm deepening that foundation with Spring Boot, REST APIs, and Hibernate, alongside 290+ LeetCode problems and two 24-hour hackathons.
         </p>
         <div class="about-stats">
           <div class="stat-card">
@@ -113,7 +113,7 @@
             <span class="stat-label">CGPA, B.E. CSE</span>
           </div>
           <div class="stat-card">
-            <span class="stat-num">260<span class="stat-unit">+</span></span>
+            <span class="stat-num">290<span class="stat-unit">+</span></span>
             <span class="stat-label">LeetCode problems solved</span>
           </div>
           <div class="stat-card">
@@ -134,14 +134,14 @@
     <div class="wrap">
       <p class="eyebrow">~/skills</p>
       <h2 class="section-title">What I work with</h2>
-      <p class="section-sub">Chips marked <span class="legend-dot"></span> are actively in progress, not yet claimed as strengths.</p>
+      <p class="section-sub">Dashed chips are fundamentals I am still building, not yet claimed as strengths.</p>
 
       <div class="skills-grid">
         <div class="skill-group">
           <h3 class="skill-group-title">Language</h3>
           <div class="chip-row">
             <span class="chip chip-solid">Java</span>
-            <span class ="chip chip-solid">Kotlin</span>
+            <span class="chip chip-learning">Kotlin</span>
           </div>
         </div>
 
@@ -164,6 +164,7 @@
           <div class="chip-row">
             <span class="chip chip-solid">PostgreSQL</span>
             <span class="chip chip-solid">MySQL</span>
+            <span class="chip chip-solid">Firebase Cloud</span>
           </div>
         </div>
 
@@ -173,7 +174,7 @@
             <span class="chip chip-solid">HTML</span>
             <span class="chip chip-solid">CSS</span>
             <span class="chip chip-solid">JavaScript</span>
-            <span class="chip chip-solid">React.js</span>
+            <span class="chip chip-learning">React.js</span>
 
           </div>
         </div>
@@ -196,7 +197,7 @@
             <span class="chip chip-solid">Java 8+ Features</span>
             <span class="chip chip-solid">Multithreading</span>
             <span class="chip chip-solid">RDBMS</span>
-            <span class="chip chip-basic">Computer Networks</span>
+            <span class="chip chip-learning">Computer Networks</span>
           </div>
         </div>
 
@@ -204,8 +205,9 @@
           <h3 class="skill-group-title">AI</h3>
           <div class="chip-row">
             <span class="chip chip-solid">Generative AI</span>
+            <span class="chip chip-solid">LLMs</span>
+            <span class="chip chip-solid">RAG</span>
             <span class="chip chip-solid">Prompt Engineering</span>
-            <span class="chip chip-solid">AI Fluency (Anthropic)</span>
           </div>
         </div>
       </div>
@@ -226,30 +228,30 @@
               <div class="file-card-head">
                 <span class="file-icon">{ }</span>
                 <div>
-                  <h3 class="file-name">GasGuard</h3>
-                  <p class="file-meta">IoT gas leakage monitoring system (simulated)</p>
+                  <h3 class="file-name">A.K.TEX</h3>
+                  <p class="file-meta">Android billing app for hosiery garment manufacturers, Tirupur</p>
                 </div>
               </div>
-              <p class="file-desc">Built after reading about a Bengaluru gas-leak tragedy that claimed 8 lives, where nothing warned people early enough to react.</p>
+              <p class="file-desc">A shop-floor billing app that raises GST invoices, shares A4 PDFs, and keeps customer payments trackable even when the network drops.</p>
               <ul class="file-points">
-                <li>Three alert states: Safe, Warning and Risk</li>
-                <li>Rapid-rise prediction that catches sudden gas spikes and always raises a Warning before Risk, so users get time to react</li>
-                <li>Real-time dashboard on web and mobile with live state indicators, graph visuals and second-by-second event logs</li>
+                <li>GST invoices with suggestion-based search and shareable A4 PDFs</li>
+                <li>Supabase auth and PostgreSQL for accounts, bills, and payment records</li>
+                <li>Local cache plus a pending-upload queue so billing continues offline and syncs later</li>
               </ul>
               <div class="file-tags">
-                <span class="tag">IoT simulation</span><span class="tag">Real-time dashboard</span><span class="tag">Web + mobile</span>
+                <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span>
               </div>
             </div>
-            <div class="state-panel" aria-label="GasGuard alert logic">
-              <p class="state-title">// alert logic</p>
+            <div class="state-panel" aria-label="A.K.TEX billing flow">
+              <p class="state-title">// billing flow</p>
               <div class="state-flow">
-                <span class="state state-safe">Safe</span>
+                <span class="state state-safe">Invoice</span>
                 <span class="state-arrow">&rsaquo;</span>
-                <span class="state state-warn">Warning</span>
+                <span class="state state-warn">A4 PDF</span>
                 <span class="state-arrow">&rsaquo;</span>
-                <span class="state state-risk">Risk</span>
+                <span class="state state-risk">Payment</span>
               </div>
-              <p class="state-note">A sudden spike always passes through Warning first.</p>
+              <p class="state-note">Offline bills sit in a pending queue until Supabase is reachable.</p>
             </div>
           </div>
         </article>
@@ -258,18 +260,18 @@
           <div class="file-card-head">
             <span class="file-icon">{ }</span>
             <div>
-              <h3 class="file-name">StudentManagementSystem<span class="file-ext">.java</span></h3>
-              <p class="file-meta">Console application</p>
+              <h3 class="file-name">BeakAI</h3>
+              <p class="file-meta">AI-assisted placement preparation Android app</p>
             </div>
           </div>
-          <p class="file-desc">A menu-driven application for managing student records end to end: create, read, update and delete.</p>
+          <p class="file-desc">A placement-prep app for scheduling tasks, practising interviews, and working through DSA and system design.</p>
           <ul class="file-points">
-            <li>CRUD operations built with OOP and the Java Collections Framework</li>
-            <li>Exception handling to keep bad input from crashing the menu loop</li>
-            <li>Modular class design for reuse and easier maintenance</li>
+            <li>MVVM app in Kotlin and Jetpack Compose, with Firebase Auth and Realtime Database</li>
+            <li>Room (SQLite) for local study data that stays available offline</li>
+            <li>Gemini chatbot plus an alarm and notification system for a daily interview question</li>
           </ul>
           <div class="file-tags">
-            <span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Collections</span>
+            <span class="tag">Kotlin</span><span class="tag">Jetpack Compose</span><span class="tag">Gemini</span><span class="tag">Firebase</span>
           </div>
         </article>
 
@@ -277,18 +279,25 @@
           <div class="file-card-head">
             <span class="file-icon">{ }</span>
             <div>
-              <h3 class="file-name">JewelleryManagementSystem<span class="file-ext">.java</span></h3>
-              <p class="file-meta">Console application</p>
+              <h3 class="file-name">GasGuard</h3>
+              <p class="file-meta">IoT gas leakage monitoring system (simulated)</p>
             </div>
           </div>
-          <p class="file-desc">An inventory and customer management system for a jewellery shop, run entirely from a console menu.</p>
+          <p class="file-desc">Built after reading about a Bengaluru gas-leak tragedy, where nothing warned people early enough to react.</p>
           <ul class="file-points">
-            <li>OOP design applied across inventory and customer records</li>
-            <li>Collections Framework and exception handling for reliable data management</li>
-            <li>Modular, menu-driven interface that is easy for a non-developer to use</li>
+            <li>Three alert states: Safe, Warning, and Risk</li>
+            <li>Rapid-rise prediction that always raises a Warning before Risk</li>
+            <li>Real-time web and mobile dashboard backed by Firebase Realtime Database</li>
           </ul>
           <div class="file-tags">
-            <span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Exception Handling</span>
+            <span class="tag">IoT</span><span class="tag">Arduino IDE</span><span class="tag">Kotlin</span><span class="tag">Firebase</span>
+          </div>
+          <div class="state-flow file-states" aria-label="GasGuard alert logic">
+            <span class="state state-safe">Safe</span>
+            <span class="state-arrow">&rsaquo;</span>
+            <span class="state state-warn">Warning</span>
+            <span class="state-arrow">&rsaquo;</span>
+            <span class="state state-risk">Risk</span>
           </div>
         </article>
 
@@ -333,13 +342,11 @@
       <div class="cert-block">
         <h3 class="cert-heading">// achievements &amp; extracurricular</h3>
         <ul class="cert-list">
-          <li><span class="cert-check">✓</span> Solved 260+ coding problems on LeetCode</li>
+          <li><span class="cert-check">✓</span> Solved 290+ coding problems on LeetCode</li>
+          <li><span class="cert-check">✓</span> Earned the AI Automation with Claude certification from Coursera</li>
+          <li><span class="cert-check">✓</span> Earned Java (Basic) from HackerRank (2025) and SQL (Basic) from HackerRank (2026)</li>
           <li><span class="cert-check">✓</span> Participated in graVITas, a 24-hour hackathon at VIT Vellore</li>
           <li><span class="cert-check">✓</span> Participated in Codenych, a 24-hour hackathon at Erode Sengunthar Engineering College</li>
-          <li><span class="cert-check">✓</span> Earned two Hackerrank certifications: Java(basic) - 2025 and SQL(basic) - 2026</li>
-          <li><span class="cert-check">✓</span> Earned two Claude certifications: AI Fluency (Anthropic) and AI Automation with Claude (Coursera)</li>
-          <li><span class="cert-check">✓</span> Active GitHub learner with Java console applications and an IoT simulation project</li>
-          <li><span class="cert-check">✓</span> Continuously learning Java fullstack development, React.js , Spring Boot and AI technologies</li>
         </ul>
       </div>
     </div>
@@ -356,7 +363,7 @@
           <span class="file-icon">↓</span>
           <div>
             <h3 class="file-name">Kishore_Saravanan_resume<span class="file-ext">.pdf</span></h3>
-            <p class="file-meta">One page · Java Fullstack focus</p>
+            <p class="file-meta">One page · Java Full Stack focus</p>
           </div>
         </div>
         <a href="assets/Kishore_Saravanan_updated_resume_linked.pdf" class="btn btn-primary" download>Download resume</a>

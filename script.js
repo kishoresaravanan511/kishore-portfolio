@@ -1,7 +1,7 @@
 // ===== Config =====
 const CODE_LINES = [
   { text: 'public class KishoreSaravanan implements ', accent: 'kw' },
-  { text: 'FullstackDeveloper', accent: 'type' },
+  { text: 'FullStackDeveloper', accent: 'type' },
   { text: ' {', accent: 'plain' },
 ];
 
@@ -9,11 +9,11 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 
 const SOURCE = [
   { kw: 'public class ', name: 'KishoreSaravanan', mid: ' implements ', type: 'FullStackDeveloper', tail: ' {' },
-  { indent: true, kw: 'private String ', name: 'role', mid: '   = ', str: '"Aspiring Java Fullstack Developer"', tail: ';' },
+  { indent: true, kw: 'private String ', name: 'role', mid: '   = ', str: '"Aspiring Java Full Stack Developer"', tail: ';' },
   { indent: true, kw: 'private String ', name: 'base', mid: '   = ', str: '"Coimbatore, Tamil Nadu"', tail: ';' },
   { indent: true, kw: 'private double ', name: 'cgpa', mid: '   = ', num: '8.1', tail: ';' },
-  { indent: true, kw: 'private String[] ', name: 'core', mid: ' = ', str: '{"Java", "OOP", "Java 8+", "DBMS"}', tail: ';' },
-  { indent: true, kw: 'private String[] ', name: 'learning', mid: ' = ', str: '{"Spring","Spring Boot","Spring MVC", "REST APIs","SOAP", "JPA", "Hibernate","Maven"}', tail: ';' },
+  { indent: true, kw: 'private String[] ', name: 'core', mid: ' = ', str: '{"Java", "Spring Boot", "REST APIs", "PostgreSQL"}', tail: ';' },
+  { indent: true, kw: 'private String[] ', name: 'apps', mid: '  = ', str: '{"Flutter", "Kotlin", "Firebase", "React.js"}', tail: ';' },
   { blank: true },
   { indent: true, kw: 'public static void ', name: 'main', mid: '(', type: 'String[] args', tail: ') {' },
   { indent: 2, kw: 'System.out.', name: 'println', mid: '(', str: '"Building real things, one class at a time."', tail: ');' },
